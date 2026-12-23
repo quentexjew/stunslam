@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "axemace",
+  "version": "1.0.0",
+  "name": "AxeMace",
+  "description": "Schild mit der Axt brechen, dann Mace-Schlag.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.axemace.AxeMaceClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
